@@ -1,0 +1,3357 @@
+{
+ "summary": {
+  "episodes": 340,
+  "faulty": 220,
+  "clean": 120,
+  "fault_types": 11,
+  "fault_recall": 1.0,
+  "fault_attribution": 1.0,
+  "clean_false_positive_rate": 0.008333333333333333,
+  "by_fault": {
+   "clean": {
+    "n": 120,
+    "flagged": 1,
+    "expected_check_fired": null
+   },
+   "angles_deg_labelled_rad": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "quat_order_mislabelled": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "length_unit_mislabelled": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "pose_in_other_frame": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "time_unit_mislabelled": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "dropped_block": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "out_of_order_time": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "nan_values": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "joint_glitch": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "joint_columns_swapped": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   },
+   "duplicate_frames": {
+    "n": 20,
+    "flagged": 20,
+    "expected_check_fired": 20
+   }
+  },
+  "resampling_20hz": {
+   "slerp": {
+    "rot_deg": 0.4519645949629838,
+    "joint_rad": 0.0025696669777312397,
+    "norm_err": 2.1649348980190552e-16
+   },
+   "nlerp": {
+    "rot_deg": 0.45191128989540924,
+    "joint_rad": 0.0025696669777312397,
+    "norm_err": 1.8411198491700514e-16
+   },
+   "linear": {
+    "rot_deg": 0.45191128426822463,
+    "joint_rad": 0.0025696669777312397,
+    "norm_err": 0.005045878214462412
+   }
+  },
+  "release": {
+   "version": "1.0.0",
+   "released_episodes": 119,
+   "quarantined": 221,
+   "snapshot_check_passed": true
+  }
+ },
+ "rows": [
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_a",
+   "robot": "so101",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "clean",
+   "flagged": false,
+   "failed_checks": [],
+   "expected_check_fired": false
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "angles_deg_labelled_rad",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "quat_order_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "length_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "pose_in_other_frame",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "time_unit_mislabelled",
+   "flagged": true,
+   "failed_checks": [
+    "sample_rate",
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "dropped_block",
+   "flagged": true,
+   "failed_checks": [
+    "frame_gaps"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "out_of_order_time",
+   "flagged": true,
+   "failed_checks": [
+    "monotonic_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "nan_values",
+   "flagged": true,
+   "failed_checks": [
+    "finite"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_glitch",
+   "flagged": true,
+   "failed_checks": [
+    "joint_speed"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "joint_limits",
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "joint_columns_swapped",
+   "flagged": true,
+   "failed_checks": [
+    "fk_position",
+    "fk_orientation"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  },
+  {
+   "source": "lab_b",
+   "robot": "panda",
+   "fault": "duplicate_frames",
+   "flagged": true,
+   "failed_checks": [
+    "duplicate_time"
+   ],
+   "expected_check_fired": true
+  }
+ ]
+}
